@@ -1,0 +1,47 @@
+{
+  "series": "星系列拾影",
+  "edition": "圆形头像版",
+  "count": 4,
+  "images": [
+    {
+      "id": "xinghe",
+      "name": "星河拾影",
+      "filename": "xinghe-shiying-avatar-final10.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 2954425,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/avatars/images/xinghe-shiying-avatar-final10.png"
+    },
+    {
+      "id": "xingyu",
+      "name": "星屿拾影",
+      "filename": "xingyu-shiying-avatar-final10.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3147516,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/avatars/images/xingyu-shiying-avatar-final10.png"
+    },
+    {
+      "id": "xinglan",
+      "name": "星澜拾影",
+      "filename": "xinglan-shiying-avatar-final10.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3548646,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/avatars/images/xinglan-shiying-avatar-final10.png"
+    },
+    {
+      "id": "xingye",
+      "name": "星野拾影",
+      "filename": "xingye-shiying-avatar-final10.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3714747,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/avatars/images/xingye-shiying-avatar-final10.png"
+    }
+  ]
+}
