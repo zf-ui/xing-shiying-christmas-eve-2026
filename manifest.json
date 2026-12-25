@@ -1,0 +1,58 @@
+{
+  "series": "星系列拾影",
+  "edition": "平安夜版",
+  "date": "2026-12-24",
+  "count": 5,
+  "images": [
+    {
+      "id": "xinghe",
+      "name": "星河拾影",
+      "filename": "xinghe-shiying-christmas-eve-2026.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3034001,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/images/xinghe-shiying-christmas-eve-2026.png"
+    },
+    {
+      "id": "xingluo",
+      "name": "星落拾影",
+      "filename": "xingluo-shiying-christmas-eve-2026.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 2557807,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/images/xingluo-shiying-christmas-eve-2026.png"
+    },
+    {
+      "id": "xingyu",
+      "name": "星屿拾影",
+      "filename": "xingyu-shiying-christmas-eve-2026.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3233165,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/images/xingyu-shiying-christmas-eve-2026.png"
+    },
+    {
+      "id": "xinglan",
+      "name": "星澜拾影",
+      "filename": "xinglan-shiying-christmas-eve-2026.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3621747,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/images/xinglan-shiying-christmas-eve-2026.png"
+    },
+    {
+      "id": "xingye",
+      "name": "星野拾影",
+      "filename": "xingye-shiying-christmas-eve-2026.png",
+      "width": 1600,
+      "height": 1600,
+      "mime_type": "image/png",
+      "bytes": 3950901,
+      "url": "https://cdn.jsdelivr.net/gh/zf-ui/xing-shiying-christmas-eve-2026@main/images/xingye-shiying-christmas-eve-2026.png"
+    }
+  ]
+}
